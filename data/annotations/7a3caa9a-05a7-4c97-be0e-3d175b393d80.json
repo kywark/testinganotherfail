@@ -20,6 +20,27 @@
         }
       ],
       "uuid": "de93d1e7-4463-401c-8507-a942adaed9c6"
+    },
+    {
+      "start_time": 3,
+      "end_time": 4,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "testing"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "testing",
+          "tag": "testing: this"
+        }
+      ],
+      "uuid": "cd9ee492-2003-4ab0-92ef-bb592eb570e3"
     }
   ],
   "set": "Default",
