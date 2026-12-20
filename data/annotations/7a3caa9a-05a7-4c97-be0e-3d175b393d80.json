@@ -41,6 +41,27 @@
         }
       ],
       "uuid": "cd9ee492-2003-4ab0-92ef-bb592eb570e3"
+    },
+    {
+      "start_time": 5,
+      "end_time": 20,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "hey!"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "testing",
+          "tag": "can I do -- this?"
+        }
+      ],
+      "uuid": "aad22f1c-3ea5-4f0a-8764-23a710a242fc"
     }
   ],
   "set": "Default",
