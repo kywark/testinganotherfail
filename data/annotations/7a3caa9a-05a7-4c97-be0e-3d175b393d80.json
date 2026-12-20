@@ -1,5 +1,27 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 2,
+      "end_time": 3,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "hello"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "testing",
+          "tag": "hello 'hi'"
+        }
+      ],
+      "uuid": "de93d1e7-4463-401c-8507-a942adaed9c6"
+    }
+  ],
   "set": "Default",
   "event_id": "b5e1839b-37bf-4328-b484-5caad0ad7f05",
   "source_id": "dce24877-6eef-48b5-894a-4729c43d7645"
