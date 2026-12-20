@@ -1,0 +1,14 @@
+{
+  "content": [],
+  "created_at": "2026-12-20T22:42:36.208Z",
+  "created_by": "kywark",
+  "title": "vimeo",
+  "slug": "vimeo",
+  "updated_at": "2026-12-20T22:42:36.208Z",
+  "updated_by": "kywark",
+  "autogenerate": {
+    "enabled": true,
+    "type": "event",
+    "type_id": "d7a4d2bd-b712-4493-aed0-eab6f396e1bb"
+  }
+}
